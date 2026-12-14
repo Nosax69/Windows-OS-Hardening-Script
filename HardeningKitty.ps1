@@ -3215,7 +3215,7 @@ $policies = @(
         Key = "SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters"
         ValueName = "SMB1"
         ValueType = "Dword"
-        ValueData = 1
+        ValueData = 0
     },
     @{
         Key = "SYSTEM\CurrentControlSet\Services\MrxSmb10"
@@ -3596,7 +3596,7 @@ $policies = @(
         Key = "SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters"
         ValueName = "SMB1"
         ValueType = "Dword"
-        ValueData = 1
+        ValueData = 0
     },
     @{
         Key = "SYSTEM\CurrentControlSet\Services\MrxSmb10"
