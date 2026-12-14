@@ -1,11 +1,6 @@
 # Windows-OS-Hardening-Script
 PowerShell script to harden Windows OS (Defender, Firewall, SMB, NTLM, WinRM, RDP, Audit &amp; Privacy settings) based on HardeningKitty audit findings.
 
-
-# Windows OS Hardening Script
-
-PowerShell script that applies Windows security hardening settings based on HardeningKitty audit findings.
-
 ## What it configures
 - Microsoft Defender (real-time protection, ASR rules, Network Protection, PUA)
 - Windows Firewall (all profiles + logging)
